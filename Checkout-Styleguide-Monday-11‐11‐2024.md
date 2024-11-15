@@ -11,5 +11,6 @@ Ik heb geleerd hoe je een Interface Inventory maakt in Figma
 ## Hoe ga je met je team deze teamopdracht aanpakken?
 Ik ben van plan om om met mijn team een sterke communicatie en taakverdeling te hebben
 
-## Waar ga je afspraken bijhouden? (Teamcanvas?) Wij zullen onze afspraken voornamelijk bijhouden op Teams en via calls op teams
+## Waar ga je afspraken bijhouden? (Teamcanvas?) 
+Wij zullen onze afspraken voornamelijk bijhouden op Teams en via calls op teams
  
