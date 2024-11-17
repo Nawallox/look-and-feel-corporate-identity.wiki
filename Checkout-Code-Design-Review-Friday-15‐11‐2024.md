@@ -1,0 +1,3 @@
+Vrijdag hebben we de checklist doorgenomen om feedbacks te geven en ontvangen. We hebben 3 groepen feedback moeten geven en hebben van 1 groep feedback ontvangen. Vervolgens hebben we 2 feedbacks gekregen en dat besproken met de groep. We hebben van de feedbacks issues gemaakt en iedere teamgenoot aan een issue gekoppeld. 
+
+Ik vond de CSS code van de groep "Red Pers" er goed uitzien, omdat er nauwelijks feedback op hun website is gegeven. Ze hebben een uitgrebreide StyleGuide en Stylesheet gemaakt. Alle codes waren tevens duidelijk opgeschreven en van de checklist was er nauwelijks wat op te merken bij hun code.
